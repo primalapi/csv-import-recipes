@@ -1,0 +1,13 @@
+{
+  "csvText": "Email,First name,Last name,Company\nana@example.com,Ana,Lopez,Acme\n,Ben,Okafor,Globex\nchris@example,Chris,Ng,Initech\nana@example.com,Ana,Lopez,Acme\n",
+  "preset": "hubspot",
+  "columns": [
+    {
+      "column": "Email",
+      "type": "email",
+      "required": true,
+      "unique": true
+    }
+  ],
+  "reportUnmappedColumns": false
+}

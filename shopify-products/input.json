@@ -1,0 +1,6 @@
+{
+  "csvText": "Title,Status,Price,Inventory quantity,Image position\nBlue mug,active,12.50,40,1\nRed mug,published,9.9x,ten,0\nGreen mug,draft,-3,5,2\n",
+  "preset": "shopify",
+  "columns": [],
+  "reportUnmappedColumns": false
+}

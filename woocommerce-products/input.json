@@ -1,0 +1,6 @@
+{
+  "csvText": "Name,Type,Published,In stock?,Tax status,Stock\nCeramic mug,simple,1,1,taxable,25\n,simple,1,1,taxable,10\nMug set,bundle,yes,1,none,3\nTea towel,simple,0,2,shipping,many\n",
+  "preset": "woocommerce",
+  "columns": [],
+  "reportUnmappedColumns": false
+}

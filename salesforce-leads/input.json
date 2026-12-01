@@ -1,0 +1,6 @@
+{
+  "csvText": "FirstName,LastName,Company,Email\nDana,Smith,Northwind,dana@example.com\nEli,,Contoso,eli@example.com\nFay,Wong,,fay@@example.com\n",
+  "preset": "salesforce",
+  "columns": [],
+  "reportUnmappedColumns": false
+}

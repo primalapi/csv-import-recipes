@@ -1,0 +1,40 @@
+{
+  "csvText": "order_id;line;sku;qty;price;ordered\nA-1;1;MUG-BLU;2;12,50;03/11/2026\nA-1;1;MUG-RED;1;9,90;03/11/2026\nA-2;1;;x;7.5;31/02/2026\n",
+  "delimiter": "semicolon",
+  "compositeKey": [
+    "order_id",
+    "line"
+  ],
+  "reportUnmappedColumns": false,
+  "columns": [
+    {
+      "column": "order_id",
+      "required": true
+    },
+    {
+      "column": "line",
+      "type": "integer",
+      "min": 1
+    },
+    {
+      "column": "sku",
+      "required": true
+    },
+    {
+      "column": "qty",
+      "type": "integer",
+      "min": 1
+    },
+    {
+      "column": "price",
+      "type": "decimal",
+      "min": 0,
+      "decimalSeparator": ","
+    },
+    {
+      "column": "ordered",
+      "type": "date",
+      "dateFormat": "DD/MM/YYYY"
+    }
+  ]
+}
