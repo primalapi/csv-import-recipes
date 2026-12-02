@@ -1,4 +1,4 @@
-Result (verdict FAIL, 5 errors, 0 warnings; live run on build 1.0.3, documented in the CSV Preflight README):
+Result (verdict FAIL, 5 errors, 0 warnings; live run on build 1.0.3, documented in the CSV Import Validator README):
 
 | row | column | value | code |
 |---|---|---|---|

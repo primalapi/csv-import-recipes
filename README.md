@@ -3,7 +3,7 @@
 Importers fail late and vaguely: "row 4,312 could not be imported", or worse, they import a wrong value quietly.
 These recipes check the file first and list every bad cell with its row, column and value.
 
-They use [CSV Preflight](https://apify.com/primalapi/csv-preflight), an Apify Actor we built. It runs deterministic
+They use [CSV Import Validator](https://apify.com/primalapi/csv-preflight), an Apify Actor we built. It runs deterministic
 checks only (no AI, no guessing). Price: $0.02 per checked file; runs that cannot complete are not charged.
 
 ## Recipes
